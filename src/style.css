@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyan: #2BD0D0;
+  --color-cyan-dark: #9AE3E3;
+  --color-dark-violet: #3A3054;
+  --color-very-dark-violet: #232127;
+  --color-dark-blue: #35323E;
+  --color-grayish-violet: #9E9AA7;
+  --color-gray: #BFBFBF;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #35323E;
+  overflow-x: hidden;
+}
+
